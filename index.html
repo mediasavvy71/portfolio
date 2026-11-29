@@ -57,17 +57,12 @@ section{scroll-margin-top:64px}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .tag{font-size:14px;padding:7px 14px;border:1px solid var(--line3);border-radius:999px}
 
-/* ─── IMPACT BAND (navy) ─── */
-.band{background:var(--navy);color:#fff;padding:36px 24px}
-.band .wrap{display:flex;flex-direction:column;gap:22px}
-.band .eyebrow{color:var(--navy-sub)}
-.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 0}
-.band-item{padding:0 28px;border-right:1px solid var(--navy-line);display:flex;flex-direction:column;gap:6px}
-.band-item:first-child{padding-left:0}
-.band-item:last-child{border-right:none;padding-right:0}
-.band-num{font-size:clamp(34px,4vw,48px);line-height:1.05;font-weight:650}
-.band-num.gold{color:var(--gold)}
-.band-label{font-size:16px;color:#DCE5F7}
+/* ─── PROOF STRIP (in hero) ─── */
+.proof-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:16px}
+.proof-item{padding:22px 24px 22px 0}
+.proof-item + .proof-item{padding-left:24px;border-left:1px solid var(--line)}
+.proof-num{font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--teal);margin-bottom:6px}
+.proof-label{font-size:14px;font-weight:500;color:var(--ink2);line-height:1.45}
 
 /* ─── FEATURED WORK ─── */
 .work{padding:88px 24px 32px}
@@ -190,7 +185,9 @@ footer .footer-email{margin-top:8px}
   .lip-grid{grid-template-columns:1fr}
   .side-card{grid-template-columns:1fr}
   .side-card .mw-thumb{border-right:none;border-bottom:1px solid var(--line);aspect-ratio:16/10;min-height:0}
-  .band-item{padding:0 20px 0 0;border-right:none}
+  .proof-strip{grid-template-columns:1fr 1fr}
+  .proof-item:nth-child(3){padding-left:0;border-left:none}
+  .proof-item:nth-child(n+3){border-top:1px solid var(--line)}
 }
 @media (max-width:640px){
   .site-nav{flex-wrap:wrap;height:auto;padding:12px 24px;gap:10px}
@@ -204,6 +201,9 @@ footer .footer-email{margin-top:8px}
   .mw-btn{width:40px;height:40px}
   .feature-metrics{grid-template-columns:1fr}
   .side-card-body{padding:28px}
+  .proof-strip{grid-template-columns:1fr}
+  .proof-item,.proof-item + .proof-item{padding:16px 0;border-left:none}
+  .proof-item + .proof-item{border-top:1px solid var(--line)}
 }
 </style>
 </head>
@@ -228,20 +228,14 @@ footer .footer-email{margin-top:8px}
 <div class="tags">
 <span class="tag">UX Strategy</span><span class="tag">Design Leadership</span><span class="tag">Systems Thinking</span><span class="tag">Design Systems</span><span class="tag">Research</span><span class="tag">Enterprise SaaS</span>
 </div>
+<div class="proof-strip">
+<div class="proof-item"><div class="proof-num">15+ years</div><div class="proof-label">Enterprise UX strategy, research and design</div></div>
+<div class="proof-item"><div class="proof-num">4 companies</div><div class="proof-label">Wells Fargo · Premier · Bank of America · LPL Financial</div></div>
+<div class="proof-item"><div class="proof-num">Mentored</div><div class="proof-label">UX designers and researchers</div></div>
+<div class="proof-item"><div class="proof-num">End to end</div><div class="proof-label">From discovery and validation through build and launch</div></div>
+</div>
 </div>
 </header>
-
-<section class="band" aria-label="Experience at a glance">
-<div class="wrap">
-<p class="eyebrow">At a glance</p>
-<div class="band-grid">
-<div class="band-item"><p class="band-num">15+ years</p><p class="band-label">Enterprise UX strategy, research and design</p></div>
-<div class="band-item"><p class="band-num gold">4 companies</p><p class="band-label">Wells Fargo · Premier · Bank of America · LPL Financial</p></div>
-<div class="band-item"><p class="band-num">Mentored</p><p class="band-label">UX designers and researchers</p></div>
-<div class="band-item"><p class="band-num">End to end</p><p class="band-label">From discovery and validation through build and launch</p></div>
-</div>
-</div>
-</section>
 
 <!-- ─── FEATURED WORK ─── -->
 <section class="work" id="work">
