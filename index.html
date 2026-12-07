@@ -257,10 +257,10 @@ footer .footer-email{margin-top:8px}
 <div class="split work-head">
 <div class="split-left">
 <p class="eyebrow amber">01 · Featured case studies</p>
-<h2 class="sec-title">Three projects, three ways I lead.</h2>
+<h2 class="sec-title">Four projects, four ways I lead.</h2>
 </div>
 <div class="split-right" style="justify-content:flex-end">
-<p class="muted">Redesigning a legacy system, validating a workflow with real users, and shipping a product with no brief.</p>
+<p class="muted">Redesigning a legacy system, reframing a product direction I didn't set, validating a workflow with real users, and shipping a product with no brief.</p>
 </div>
 </div>
 
@@ -280,6 +280,23 @@ footer .footer-email{margin-top:8px}
 <a class="btn btn-teal" href="supply_chain_hero_variant.html">Read case study →</a>
 </div>
 <div class="feature-visual"><div class="feature-shot"><img alt="Cost Strategy dashboard overview" src="images/22515bbcd0f2.webp"></div></div>
+</article>
+
+<article class="feature">
+<div class="feature-text">
+<p class="feature-strength">Leadership without authority</p>
+<p class="feature-eyebrow">Bank of America · Financial Services</p>
+<h3>Simplifying the work, not just the interface</h3>
+<p class="feature-attr">Bank of America · Co-product designer · Individual contributor</p>
+<p class="feature-desc">Joined after the product direction was set, observed 20 real collections calls with a product partner, and reframed a screen refresh into a guided workflow that builds business rules and eligibility into the system.</p>
+<div class="feature-tags"><span>Problem Reframing</span><span>Customer Discovery</span><span>Workflow Orchestration</span></div>
+<div class="feature-metrics">
+<div><p class="fm-num">50%</p><p class="fm-label">Estimated fewer assisted resolutions</p></div>
+<div><p class="fm-num">27%</p><p class="fm-label">Estimated lower average handle time</p></div>
+</div>
+<a class="btn btn-teal" href="collections_agent_workstation.html">Read case study →</a>
+</div>
+<div class="feature-visual"><div class="feature-shot"><img alt="Collections workstation: Underlying Circumstances prompt opened on a delinquent account" src="images/ee2a6ce89c82.webp"></div></div>
 </article>
 
 <article class="feature">
@@ -336,17 +353,6 @@ footer .footer-email{margin-top:8px}
 <div class="mw-carousel" data-carousel>
 <div class="mw-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="More work: case studies. Scrolls automatically; hover or focus to pause, or use the arrow buttons.">
 <div class="mw-track">
-<a class="mw-card" href="collections_agent_workstation.html">
-<div class="mw-thumb"><img alt="Collections workstation: Underlying Circumstances prompt opened on a delinquent account" src="images/ee2a6ce89c82.webp"></div>
-<div class="mw-body">
-<p class="mw-eyebrow">Bank of America · Financial Services</p>
-<h3 class="mw-title">Simplifying the work, not just the interface</h3>
-<p class="mw-role">Co-product designer · individual contributor</p>
-<p class="mw-desc">Turned a screen refresh into a guided workflow that builds business rules into the system.</p>
-<p class="mw-metric"><strong>50%</strong>estimated fewer assisted resolutions</p>
-<p class="mw-note">Visuals are representative, per client IP rules.</p>
-<span class="mw-link">Read case study →</span>
-</div></a>
 <a class="mw-card" href="hospital_quality_performance.html">
 <div class="mw-thumb"><img alt="Star Watch overview: Measure Category Performance for Mortality, Readmission, Safety of Care, and Patient Experience" src="images/ba1befe475a7.webp"></div>
 <div class="mw-body">
@@ -507,10 +513,13 @@ footer .footer-email{margin-top:8px}
   var section=root.closest('section');
   var btns=section.querySelectorAll('.mw-btn[data-dir]'), toggle=section.querySelector('.mw-toggle');
   var originals=[].slice.call(track.children);
-  originals.forEach(function(card){
-    var c=card.cloneNode(true); c.setAttribute('aria-hidden','true'); c.setAttribute('tabindex','-1');
-    c.classList.add('mw-clone'); track.appendChild(c);
-  });
+  // Two sets of clones so the loop still wraps when only a few cards fill the viewport
+  for(var k=0;k<2;k++){
+    originals.forEach(function(card){
+      var c=card.cloneNode(true); c.setAttribute('aria-hidden','true'); c.setAttribute('tabindex','-1');
+      c.classList.add('mw-clone'); track.appendChild(c);
+    });
+  }
   var firstClone=track.children[originals.length];
   var setW=0, step=0, pos=0, target=null, last=null;
   var SPEED=32;
