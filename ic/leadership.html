@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How I Work | William Teppig</title>
+<meta name="description" content="How William Teppig works: a hands-on design process, four principles proven in real projects, and mentoring."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+/* ─── Tokens (shared with index.html) ─── */
+:root{
+  --bg:#F5F4F0; --white:#FFFFFF; --ink:#16201F; --ink2:#3C4846; --ink3:#5B6664;
+  --line:#E3E0D8; --line2:#D9D6CE; --line3:#C9C6BE; --line-soft:#EEECE6;
+  --teal:#0E5E5B; --teal-d:#093F3D; --mint:#E4EFEC; --mint-line:#B9D6D1;
+  --amber:#A85A12; --amber-d:#7A3F0B;
+  --navy:#0C1B3D; --navy-line:#2B3D66; --navy-text:#D3DCEE; --navy-eyebrow:#A9C1F0; --gold:#F2B77E;
+  --serif:'DM Serif Display',Georgia,serif; --sans:Inter,system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)} a:hover{color:var(--teal-d)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto}
+section{scroll-margin-top:64px}
+
+/* shared type */
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink3)}
+.eyebrow.teal{color:var(--teal)} .eyebrow.amber{color:var(--amber)}
+.sec-title{margin-top:10px;font-size:36px;line-height:1.15}
+.muted{color:var(--ink2)}
+
+/* split section header */
+.split{display:flex;flex-wrap:wrap;gap:48px}
+.split-left{flex:1 1 260px}
+.split-right{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:20px}
+
+/* ─── NAV ─── */
+.site-nav{position:sticky;top:0;z-index:100;background:rgba(248,248,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #E4E4E0;padding:0 48px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.site-nav .brand{display:inline-flex;align-items:center;text-decoration:none}
+.site-nav .brand img{height:28px;width:auto;display:block}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:12px;font-weight:500;color:#4A4A46;text-decoration:none;letter-spacing:.02em}
+.nav-links a:hover{color:#006d77}
+
+/* ─── HERO ─── */
+.hero{background:var(--white);padding:96px 24px 80px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:flex;flex-direction:column;gap:28px}
+.hero-eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:clamp(44px,6vw,84px);line-height:1.02;max-width:960px}
+.hero-sub{font-size:21px;line-height:1.55;max-width:780px}
+
+/* sections */
+.sec{padding:88px 24px}
+.sec.white{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec .wrap{display:flex;flex-direction:column;gap:40px}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px 36px;display:flex;flex-direction:column;gap:12px}
+.sec.white .card{background:var(--bg)}
+.card-tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-d);font-weight:600}
+.card h3{font-size:24px;line-height:1.25}
+.card p{font-size:16px;color:var(--ink2)}
+.practice{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.practice-label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.card .practice-also{font-size:14px;color:var(--ink2);font-style:italic}
+.practice-link{font-size:14px;font-weight:600;text-decoration:none}
+.practice-link:hover,.practice-also a:hover{text-decoration:underline}
+.practice-also a{font-weight:600;font-style:normal;text-decoration:none}
+.card-foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px;font-weight:600;color:var(--teal)}
+
+/* quote blocks */
+.belief{background:var(--mint);border-radius:16px;padding:44px 48px}
+.belief .quote{margin-top:12px;font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.3;max-width:900px}
+
+/* process */
+.note{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:0 16px 16px 0;padding:28px 32px;display:flex;flex-direction:column;gap:8px}
+.note strong{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.3}
+.note p{font-size:16px;color:var(--ink2)}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{font-size:14px;padding:7px 14px;border:1px solid var(--line3);border-radius:999px;background:var(--white)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.step-num{font-family:var(--serif);font-size:15px;color:var(--teal)}
+.step-name{font-weight:600;font-size:18px;line-height:1.3}
+.step p{font-size:15px;color:var(--ink2)}
+.principles{font-size:16px;color:var(--ink2);max-width:860px;padding-top:16px;border-top:1px solid var(--line)}
+.principles strong{color:var(--ink)}
+.link-strong{font-weight:600;text-decoration:none;font-size:15px}
+
+/* buttons */
+.btn{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.02em;text-decoration:none;border-radius:999px;padding:12px 24px;transition:background .15s,border-color .15s,color .15s}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-d);color:#fff}
+.btn-line{border:1px solid var(--line3);color:var(--ink);background:var(--white)}
+.btn-line:hover{border-color:var(--teal);color:var(--teal)}
+
+/* ─── CONTACT / FOOTER ─── */
+.contact{padding:96px 24px;background:var(--mint)}
+.contact .wrap{display:flex;flex-direction:column;gap:28px}
+.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.15}
+.contact p.lead{font-size:clamp(20px,2.4vw,26px);line-height:1.35;font-family:var(--serif);color:var(--teal);max-width:820px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px}
+footer{padding:32px 24px;background:var(--navy);color:var(--navy-text);text-align:center;font-size:14px}
+footer strong{color:#fff;font-weight:600}
+footer a{color:var(--navy-text);text-decoration:none;border-bottom:1px solid currentColor}
+footer a:hover{color:#fff}
+footer .footer-email{margin-top:8px}
+
+/* ─── Responsive ─── */
+@media (max-width:900px){
+  .card-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .site-nav{flex-wrap:wrap;height:auto;padding:12px 24px;gap:10px}
+  .nav-links{flex-wrap:wrap;gap:12px 18px}
+  .hero{padding:64px 24px 56px}
+  .hero-sub{font-size:18px}
+  .sec{padding:64px 24px}
+  .card{padding:28px}
+  .belief{padding:32px 28px}
+  .note{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Main">
+<a class="brand" href="index.html#top"><img alt="William Teppig" src="images/f77d54b9a753.webp"></a>
+<div class="nav-links">
+<a href="index.html#work">Work</a>
+<a href="index.html#leadership">Approach</a>
+<a href="index.html#process">How I Work</a>
+<a href="index.html#about">About</a>
+</div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<header class="hero" id="top">
+<div class="wrap">
+<p class="hero-eyebrow">Process · Principles · Mentoring</p>
+<h1>How I work.</h1>
+<p class="hero-sub">I do the work hands-on and bring the team with me. I believe in servant leadership. We win as a team and take our lumps as a team, and my job is to make the people around me better. Strong design leadership isn't about having all the answers; it's about helping others build the judgment and confidence to find better ones.</p>
+</div>
+</header>
+
+<!-- ─── PROCESS ─── -->
+<section class="sec" id="process" aria-labelledby="process-title">
+<div class="wrap">
+<div class="split">
+<div class="split-left">
+<p class="eyebrow amber">01 · Process</p>
+<h2 class="sec-title" id="process-title">The process: structured to scale with ambiguity</h2>
+</div>
+<div class="split-right">
+<p class="muted">I use seven connected activities as a toolkit, not a fixed sequence. The depth of each activity depends on what the team already knows, the impact of getting a decision wrong, and the evidence needed to proceed. Some work calls for deeper discovery; other work can move directly into prototyping or delivery.</p>
+</div>
+</div>
+
+<div class="note" role="note">
+<strong>Keep delivery moving while reducing uncertainty.</strong>
+<p>I separate reversible, low-risk choices from assumptions that could significantly affect users or the business. Teams can act on reliable information today while we investigate consequential unknowns through targeted research, prototypes, and feedback as the work unfolds.</p>
+</div>
+
+<div class="tags" aria-label="The process scales to the situation">
+<span class="tag">High ambiguity · Deep framing and discovery</span>
+<span class="tag">Moderate ambiguity · Focused research and validation</span>
+<span class="tag">Low ambiguity · Reuse evidence and accelerate delivery</span>
+</div>
+
+<div class="steps">
+<div class="step"><p class="step-num">01</p><p class="step-name">Frame</p><p>Align on the user problem, business outcomes, assumptions, constraints, and success metrics.</p></div>
+<div class="step"><p class="step-num">02</p><p class="step-name">Discover</p><p>Interview users and stakeholders; review analytics and existing research; map people, processes, data, systems, and decisions.</p></div>
+<div class="step"><p class="step-num">03</p><p class="step-name">Synthesize</p><p>Turn findings into journeys, workflows, opportunity areas, and a shared experience strategy.</p></div>
+<div class="step"><p class="step-num">04</p><p class="step-name">Explore</p><p>Compare concepts, information architecture, and task flows against user needs, feasibility, accessibility, and business goals.</p></div>
+<div class="step"><p class="step-num">05</p><p class="step-name">Validate</p><p>Prototype at the lowest useful fidelity. Test realistic tasks and risky assumptions; use feedback to iterate.</p></div>
+<div class="step"><p class="step-num">06</p><p class="step-name">Deliver &amp; Launch</p><p>Finalize UI, content, states, accessibility checks, and engineering specs. Stay engaged through build, QA, and release.</p></div>
+<div class="step"><p class="step-num">07</p><p class="step-name">Measure &amp; Iterate</p><p>Review task success, time on task, errors, adoption, and business KPIs. Feed learnings into the next cycle.</p></div>
+</div>
+
+<p class="principles"><strong>Working rules: </strong>Start with the problem, not a solution. Test behavior, not just preferences. Use established design-system patterns and accessibility checks. Collaborate with engineering before and after handoff.</p>
+<p><a class="link-strong" href="index.html#process">See how I use AI at each step →</a></p>
+</div>
+</section>
+
+<!-- ─── PRINCIPLES IN PRACTICE ─── -->
+<section class="sec white" id="leadership-principles" aria-labelledby="principles-title">
+<div class="wrap">
+<div class="split">
+<div class="split-left">
+<p class="eyebrow amber">02 · Principles in practice</p>
+<h2 class="sec-title" id="principles-title">Four principles, proven in the work.</h2>
+</div>
+<div class="split-right">
+<p class="muted">Real projects rarely offer ideal conditions. Each principle below shows up in one of my featured case studies, including the tradeoffs I made along the way.</p>
+</div>
+</div>
+<div class="card-grid">
+<article class="card">
+<p class="card-tag">Principle 01</p>
+<h3>Create clarity from ambiguity</h3>
+<p>Ambiguity does not stop progress. I move forward with what we know when the risk is low, while actively identifying and investigating higher-risk assumptions.</p>
+<div class="practice">
+<p class="practice-label">In practice · Crisis Forecasting</p>
+<p>Early in COVID-19, Premier needed an outbreak early-warning product before its users, data model or requirements were settled. I treated each high-fidelity build as a hypothesis reviewed with data science. When engineering estimates showed our richer experience couldn't ship on schedule, I protected the core workflow, simplified the build into Power BI and kept the full experience on the roadmap.</p>
+<a class="practice-link" href="Crisis%20Forecasting%20Planning.html">Read the case study →</a>
+</div>
+</article>
+<article class="card">
+<p class="card-tag">Principle 02</p>
+<h3>Align teams around shared outcomes</h3>
+<p>I connect user needs, business priorities and technical constraints, so teams pull toward the same result instead of competing requests.</p>
+<div class="practice">
+<p class="practice-label">In practice · Bank of America Collections</p>
+<p>I joined after the product direction was set, observed 20 real collections calls with a product partner, and reframed a screen refresh into a guided workflow that builds business rules and eligibility into the system, bringing Product, Engineering, Compliance and Operations onto one decision framework.</p>
+<p class="practice-also">Also in Hospital Quality: balanced executive, quality-team and hospital-user needs through shared use cases and journey maps. <a href="hospital_quality_performance.html">See it →</a></p>
+<a class="practice-link" href="collections_agent_workstation.html">Read the case study →</a>
+</div>
+</article>
+<article class="card">
+<p class="card-tag">Principle 03</p>
+<h3>Let evidence guide decisions</h3>
+<p>When research access is limited, I form provisional hypotheses from support insights, analysts and subject-matter experts and make the uncertainty explicit. When options compete, I prototype alternatives and compare them, so teams choose a defensible direction instead of the loudest opinion.</p>
+<div class="practice">
+<p class="practice-label">In practice · EQuIPP 2.0</p>
+<p>Six moderated sessions with pharmacists showed the real risk was comprehension, not navigation. I kept evidence separate per participant before looking for patterns, which stopped one power user from steering priorities, and turned the findings into eight prioritized recommendations.</p>
+<a class="practice-link" href="equipp_pharmacy_quality.html">Read the case study →</a>
+</div>
+</article>
+<article class="card">
+<p class="card-tag">Principle 04</p>
+<h3>Own outcomes beyond handoff</h3>
+<p>Handoff isn't the end of UX. I partner through build, QA, launch and iteration, and measure whether the shipped experience improved the outcome.</p>
+<div class="practice">
+<p class="practice-label">In practice · Supply Chain</p>
+<p>I rebuilt a legacy approval flow around the five questions an approver actually asks, for 40% fewer steps across primary procurement tasks, then defined the usability study and success targets, such as zero wrong approve or reject decisions, to measure the redesign.</p>
+<a class="practice-link" href="supply_chain_hero_variant.html">Read the case study →</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ─── PEOPLE LEADERSHIP ─── -->
+<section class="sec" id="people-leadership" aria-labelledby="people-leadership-title">
+<div class="wrap">
+<div class="split">
+<div class="split-left">
+<p class="eyebrow amber">03 · Mentoring &amp; design critique · Premier</p>
+<h2 class="sec-title" id="people-leadership-title">Developing designers. Strengthening teams.</h2>
+</div>
+<div class="split-right">
+<p class="muted">At Premier, I mentored UX designers and UX researchers, helping them work through design challenges, develop their craft, and build the confidence to own increasingly complex work. My approach combines practical coaching with thoughtful critique, shared standards, and room for independent decision-making.</p>
+</div>
+</div>
+<div class="card-grid">
+<article class="card"><p class="card-tag">01 · Grow</p><h3>Mentorship &amp; professional growth</h3><p>Coached junior designers on UX methods, helped teammates recognize their strengths and build new skills, and supported their growth as they took on more complex projects.</p></article>
+<article class="card"><p class="card-tag">02 · Challenge</p><h3>Design critique &amp; actionable feedback</h3><p>Facilitated design reviews that challenged assumptions and encouraged constructive discussion. Offered specific feedback to help designers refine solutions and strengthen their reasoning.</p></article>
+<article class="card"><p class="card-tag">03 · Elevate</p><h3>Design quality &amp; shared practices</h3><p>Established shared UX principles and encouraged consistent practices, helping the team improve accessibility, usability, and interaction design across its work.</p></article>
+<article class="card"><p class="card-tag">04 · Empower</p><h3>Ownership &amp; team development</h3><p>Gave designers meaningful ownership and autonomy without micromanaging. Created opportunities for knowledge sharing, peer feedback, collaborative problem-solving, and continuous improvement.</p></article>
+</div>
+</div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section class="contact">
+<div class="wrap">
+<p class="eyebrow teal">Let's talk</p>
+<h2>Open to senior and lead product design roles.</h2>
+<p class="lead">Enterprise SaaS, healthcare, and financial services.</p>
+<div class="contact-actions">
+<a class="btn btn-teal" href="mailto:wteppig@gmail.com">wteppig@gmail.com</a>
+<a class="btn btn-line" href="https://www.linkedin.com/in/billteppig/" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p><strong>William Teppig</strong> · Senior / Lead Product Designer | Enterprise UX</p>
+<p class="footer-email"><a href="mailto:wteppig@gmail.com">wteppig@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

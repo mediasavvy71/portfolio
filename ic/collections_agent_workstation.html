@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Simplifying the work, not just the interface · William Teppig</title>
+<meta name="description" content="Collections Workstation case study: reframing a legacy application modernization into a guided, context-aware collections experience."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F4F0}
+a{color:#0E5E5B}a:hover{color:#093F3D}
+h1,h2,h3,h4{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+p{margin:0}
+ul{margin:0;padding-left:20px}
+li{margin:0 0 8px}
+.site-nav .nav-links a:hover{color:#006d77 !important}
+@media (max-width:640px){.site-nav{flex-wrap:wrap;height:auto !important;padding:12px 24px !important;gap:10px}.site-nav .nav-links{flex-wrap:wrap;gap:12px 18px !important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #16201F; background: #F5F4F0; font-size: 17px; line-height: 1.6">
+
+<nav class="site-nav" aria-label="Main" style="position: sticky; top: 0; z-index: 100; background: rgba(248, 248, 246, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid #E4E4E0; padding: 0 48px; display: flex; align-items: center; justify-content: space-between; height: 64px; box-sizing: border-box">
+<a href="index.html#top" style="display: inline-flex; align-items: center; text-decoration: none"><img alt="William Teppig" src="images/f77d54b9a753.webp" style="height: 28px; width: auto; display: block"></a>
+<div class="nav-links" style="display: flex; gap: 32px; align-items: center">
+<a href="index.html#work" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">Work</a>
+<a href="index.html#leadership" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">Approach</a>
+<a href="index.html#process" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">How I Work</a>
+<a href="index.html#about" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">About</a>
+</div>
+</nav>
+
+<header style="background: #FFFFFF; color: #16201F; padding: 96px 24px 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<p style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #16201F; font-weight: 600">Bank of America · Financial Services</p>
+<h1 style="margin: 0; font-size: clamp(44px, 6vw, 84px); line-height: 1.02; font-weight: 400; max-width: 960px">Simplifying the work, not just the interface.</h1>
+<p style="font-size: 21px; line-height: 1.55; color: #16201F; max-width: 780px">Reframing a legacy application modernization initiative into a guided, context-aware collections experience that embeds business expertise into the workflow, reduces cognitive complexity, and empowers agents to focus on the customer.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px">
+<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Product strategy</span>
+<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Customer discovery</span>
+<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Enterprise UX</span>
+<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Systems thinking</span>
+<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Workflow orchestration</span>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 64px auto 0">
+<img src="images/ee2a6ce89c82.webp" alt="The new collections view: the Underlying Circumstances prompt opened on a delinquent account, asking whether the customer can bring the account current." style="width: 100%; height: auto; aspect-ratio: 1920 / 810; object-fit: cover; object-position: top; display: block; border: 1px solid #D9D6CE; border-bottom: 0; border-radius: 12px 12px 0 0; background: #FFFFFF">
+</div>
+</header>
+<section aria-label="Estimated impact and results" style="background: #0C1B3D; color: #FFFFFF; padding: 36px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px">
+<p style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #BFD0F2; font-weight: 600">Estimated impact &amp; results</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 0">
+<div style="padding-right: 28px; border-right: 1px solid #2B3D66; display: flex; flex-direction: column; gap: 6px">
+<p style="font-family: Inter, system-ui, sans-serif; font-size: clamp(40px, 5vw, 56px); line-height: 1.05; font-weight: 650">27%</p>
+<p style="font-size: 16px; color: #DCE5F7">Lower average handle time</p>
+</div>
+<div style="padding: 0 28px; border-right: 1px solid #2B3D66; display: flex; flex-direction: column; gap: 6px">
+<p style="font-family: Inter, system-ui, sans-serif; font-size: clamp(40px, 5vw, 56px); line-height: 1.05; font-weight: 650; color: #F2B77E">50%</p>
+<p style="font-size: 16px; font-weight: 600; color: #FFFFFF">Fewer assisted resolutions</p>
+<p style="font-size: 14px; color: #BFD0F2">Calls where a senior agent had to step in to help close</p>
+</div>
+<div style="padding-left: 28px; display: flex; flex-direction: column; gap: 6px">
+<p style="font-family: Inter, system-ui, sans-serif; font-size: clamp(40px, 5vw, 56px); line-height: 1.05; font-weight: 650">25%</p>
+<p style="font-size: 16px; color: #DCE5F7">Fewer escalations</p>
+<p style="font-size: 14px; color: #BFD0F2">Calls handed off to a senior agent</p>
+</div>
+</div>
+<p style="font-size: 14px; color: #BFD0F2; max-width: 860px; padding-top: 16px; border-top: 1px solid #2B3D66">Estimated from one month of call reporting at a single call center, by identifying which calls the guided workflow would affect, based on call type and whether the call required an assisted resolution.</p>
+</div>
+</section>
+
+
+<section style="padding: 72px 24px 0">
+<div style="box-sizing: border-box; max-width: 1120px; margin: 0 auto; background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px; padding: 36px 40px; display: flex; flex-direction: column; gap: 24px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">At a glance</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 36px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">The problem</p>
+<p style="font-size: 16px">Agents were absorbing the business’s complexity, interpreting rules, programs and eligibility live on difficult calls. The planned redesign modernized the screen, not the decisions.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">My role</p>
+<p style="font-size: 16px">Co-product designer and individual contributor, backfilling an open position after the product direction was set. Partnered with Product to observe real collections calls.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">Key decision</p>
+<p style="font-size: 16px">Shift from simplifying the interface to simplifying the work: a guided workflow with exception paths, delivered as a tab inside the legacy product.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">Outcome</p>
+<p style="font-size: 16px">A research-informed direction aimed at lower handle time, fewer senior-agent assisted resolutions and escalations, and faster novice proficiency, with a phased path to sunset the legacy product.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 56px 24px 24px">
+<div style="max-width: 1120px; margin: 0 auto">
+<div style="background: #E4EFEC; border-radius: 16px; padding: 44px 48px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">Design challenge</p>
+<p style="margin-top: 12px; font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.3; font-weight: 400; max-width: 900px">How might we reduce the complexity of collections work while enabling agents to deliver consistent, efficient, and empathetic customer experiences?</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 260px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A85A12; font-weight: 600">01 · Situation</p>
+<h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">An established solution to an undefined problem</h2>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p>I joined the Collections Workstation team as a co-product designer and individual contributor, backfilling an open position, after the product team had already established its design direction.</p>
+<p>The existing workstation was a legacy, Windows ribbon-based application that presented agents with a highly data-dense account view. The product team’s vision, informed primarily by market research, was to modernize the experience through a card-based interface and simplified navigation. The underlying philosophy emphasized empathy, agent flexibility, and letting customers drive the conversation.</p>
+<p>However, UX had limited autonomy to conduct formative research, and the proposed experience had not been sufficiently informed by direct observation of how agents actually performed their work.</p>
+<p>The collections industry also faced significant workforce retention challenges, making dependence on extensive training and institutional knowledge an important operational concern.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 24px 80px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #7A3F0B; font-weight: 600">Where I started</p>
+<p style="font-size: 14px; color: #5B6664">Representative mockup</p>
+</div>
+<img src="images/bd345c260dd3.webp" alt="Legacy Unified Collections &amp; Recovery System with a new Agent Workstation tab first in its tab row, a Windows-style ribbon menu of dozens of commands above a dense account view of contact, account summary, account details, action and activity panels, plus a tabbed workspace of form fields." style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
+<figcaption style="display: flex; flex-direction: column; gap: 6px; max-width: 820px">
+<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">Legacy workstation: ribbon menu and data-dense account view</span>
+<span style="color: #3C4846; font-size: 16px">Dozens of commands across the ribbon and every account attribute on one screen. The agent decides what matters and what to do next. The new view opens from the Agent Workstation tab, first in the tab row.</span>
+</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">The requested direction</p>
+<p style="font-size: 14px; color: #5B6664">Representative mockup</p>
+</div>
+<img src="images/ce07216e2580.webp" alt="The legacy product’s title bar and tab row with the Agent Workstation tab selected, opening a modernized account view with an icon navigation rail, a left workflow menu listing underlying circumstances, mail hold code, review for offers and missing contact info, and a grid of summary cards for client, account, delinquency, payment, client offer and secured amount." style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
+<figcaption style="display: flex; flex-direction: column; gap: 6px; max-width: 820px">
+<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">Product team’s solution: card-based view with a left workflow menu, opened as a tab in the legacy product</span>
+<span style="color: #3C4846; font-size: 16px">A cleaner, modern layout with summary cards and a menu of workflows the agent chooses from, opened from the Agent Workstation tab without leaving the legacy product. The screen is simpler, but the agent still has to know which workflow fits each customer and which resolutions they qualify for.</span>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 260px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A85A12; font-weight: 600">02 · Task</p>
+<h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">Looking beyond interface modernization</h2>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p>My initial responsibility was to execute the established product vision and translate it into a modern, intuitive workstation. But I saw an opportunity to understand the relationship between agent workflows, customer needs, and business objectives more deeply. My objectives evolved to include:</p>
+<ul>
+<li>Establishing opportunities for customer discovery within existing organizational constraints.</li>
+<li>Understanding agent behaviors, decision-making processes, and operational pain points.</li>
+<li>Identifying whether the proposed interface addressed the underlying problems.</li>
+<li>Reducing cognitive load without compromising agent autonomy.</li>
+<li>Connecting the experience strategy to measurable business objectives.</li>
+</ul>
+<p style="font-weight: 500">As an individual contributor, I needed to influence product direction through evidence, collaboration, and design rationale rather than positional authority.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div>
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A85A12; font-weight: 600">03 · Action</p>
+<h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400; max-width: 720px">From observing 20 calls to reframing the problem</h2>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 400">1. Established opportunities for customer discovery</h3>
+<p>While continuing to execute the established direction, I built a relationship with a product partner and advocated for greater exposure to customers and their operating environments. That partnership led to recurring sessions observing real collections calls and how agents navigated customer interactions.</p>
+<p>These observations grounded our design decisions in actual behavior rather than assumptions about how agents should work.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 400">2. Identified systemic barriers to agent effectiveness</h3>
+<p>Agents were managing significant complexity beyond the interface itself: interpreting business rules, assistance programs, eligibility requirements, and individual circumstances, all while handling emotionally challenging conversations.</p>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px; padding: 40px 44px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">What I observed</p>
+<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px 40px">
+<p style="padding-top: 14px; border-top: 1px solid #E3E0D8">Agents created external notes, scripts, and workarounds to accelerate their work.</p>
+<p style="padding-top: 14px; border-top: 1px solid #E3E0D8">Agents relied heavily on recalling extensive training.</p>
+<p style="padding-top: 14px; border-top: 1px solid #E3E0D8">Complex customer circumstances frequently overwhelmed less experienced agents.</p>
+<p style="padding-top: 14px; border-top: 1px solid #E3E0D8">Customers with comparable circumstances could receive inconsistent resolution options.</p>
+<p style="padding-top: 14px; border-top: 1px solid #E3E0D8">Difficult interactions often required senior-agent assistance or intervention, consuming extra operational capacity.</p>
+</div>
+<p style="margin-top: 28px; font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; line-height: 1.35; font-weight: 400; color: #0E5E5B">The organization was transferring much of its business complexity onto the agent.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 40px 24px 72px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">The discovery: where complexity lived</p>
+<h3 style="margin: 0; font-size: 26px; font-weight: 400">Original experience: the agent absorbs the complexity of the business</h3>
+<div style="background: #FBEFE4; border-radius: 16px; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Business rules</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Assistance programs</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Eligibility requirements</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Customer circumstances</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Emotional conversation</span>
+</div>
+<svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#A85A12" stroke-width="2" aria-hidden="true"><path d="M12 2v34M4 28l8 8 8-8"/></svg>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 20px">
+<div style="background: #A85A12; color: #FFFFFF; border-radius: 12px; padding: 20px 32px; text-align: center; max-width: 420px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; font-weight: 400">Agent</p>
+<p style="font-size: 15px; color: #FBE9D8">Interprets every rule, recalls every option, and manages the conversation, all at once</p>
+</div>
+<svg width="40" height="24" viewBox="0 0 40 24" fill="none" stroke="#A85A12" stroke-width="2" aria-hidden="true"><path d="M38 12H4M12 4l-8 8 8 8"/></svg>
+<div style="border: 1px dashed #A85A12; border-radius: 12px; padding: 16px 20px; max-width: 360px; display: flex; flex-direction: column; gap: 10px">
+<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #7A3F0B; font-weight: 600">Helps agents rely on to navigate the legacy application</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 999px; padding: 6px 12px; font-size: 14px">External notes</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 999px; padding: 6px 12px; font-size: 14px">Personal scripts</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 999px; padding: 6px 12px; font-size: 14px">Workarounds</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 999px; padding: 6px 12px; font-size: 14px">Memorized training</span>
+<span style="background: #FFFFFF; border: 1px solid #E6CDB5; border-radius: 999px; padding: 6px 12px; font-size: 14px">Senior-agent help</span>
+</div>
+</div>
+</div>
+<svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#A85A12" stroke-width="2" aria-hidden="true"><path d="M12 2v34M4 28l8 8 8-8"/></svg>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+<span style="border: 1px dashed #A85A12; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #7A3F0B">Inconsistent resolutions</span>
+<span style="border: 1px dashed #A85A12; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #7A3F0B">Senior agent assistance and escalation</span>
+<span style="border: 1px dashed #A85A12; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #7A3F0B">Slower novice proficiency</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8">
+<div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 400">3. Reframed the problem</h3>
+<p>Modernizing the interface and simplifying navigation would not necessarily simplify the decisions agents had to make. The fundamental problem wasn’t information density or navigation. It was the cognitive burden of interpreting business rules, evaluating circumstances, and identifying appropriate resolutions in real time.</p>
+<p>The emphasis on empathy was well-intentioned, but agents were being asked to manage emotionally demanding conversations while simultaneously solving complex decision problems.</p>
+</div>
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 18px; background: #0C1B3D; color: #F5F4F0; border-radius: 16px; padding: 40px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A9C1F0; font-weight: 600">The reframe</p>
+<p style="font-size: 19px; color: #AEBBD6; text-decoration: line-through">Simplify the interface</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 34px; line-height: 1.15; font-weight: 400">Simplify the work</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 400">4. Proposed a guided orchestration strategy</h3>
+<p>I proposed shifting the interaction model from predominantly free-form navigation to a guided, workflow-driven experience supported by an orchestration layer. As information about the customer is gathered, the system progressively narrows the decision space and surfaces relevant next actions based on circumstances, business rules, and program eligibility.</p>
+<p>Rather than requiring agents to recall every possible resolution, the experience brings applicable options directly into their workflow. Because not every scenario can be anticipated, agents keep a path to direct navigation for complex exceptions, including the legacy view itself. This hybrid approach balances operational consistency with agent autonomy.</p>
+</div>
+
+<p style="margin-top: 16px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">The strategy: redistribute cognitive responsibility</p>
+<div style="background: #E4EFEC; border-radius: 16px; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+<span style="background: #FFFFFF; border: 1px solid #B9D6D1; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Business rules</span>
+<span style="background: #FFFFFF; border: 1px solid #B9D6D1; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Assistance programs</span>
+<span style="background: #FFFFFF; border: 1px solid #B9D6D1; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Eligibility requirements</span>
+<span style="background: #FFFFFF; border: 1px solid #B9D6D1; border-radius: 8px; padding: 10px 16px; font-size: 15px; font-weight: 500">Customer circumstances</span>
+</div>
+<svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#0E5E5B" stroke-width="2" aria-hidden="true"><path d="M12 2v34M4 28l8 8 8-8"/></svg>
+<div style="background: #0E5E5B; color: #FFFFFF; border-radius: 12px; padding: 20px 32px; text-align: center; max-width: 460px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; font-weight: 400">Orchestration layer</p>
+<p style="font-size: 15px; color: #D4ECE8">Narrows the decision space as information is gathered and surfaces eligible next actions</p>
+</div>
+<svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#0E5E5B" stroke-width="2" aria-hidden="true"><path d="M12 2v34M4 28l8 8 8-8"/></svg>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 16px">
+<div style="background: #FFFFFF; border: 2px solid #0E5E5B; border-radius: 12px; padding: 18px 28px; text-align: center; max-width: 380px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">Agent</p>
+<p style="font-size: 15px; color: #3C4846">Applies human judgment and gives full attention to the customer</p>
+</div>
+<div style="border: 1px dashed #0E5E5B; border-radius: 12px; padding: 18px 24px; text-align: center; max-width: 300px">
+<p style="font-weight: 600; font-size: 16px">Exception path</p>
+<p style="font-size: 15px; color: #3C4846">The legacy view stays available for complex scenarios the new view doesn’t yet support</p>
+</div>
+</div>
+<svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#0E5E5B" stroke-width="2" aria-hidden="true"><path d="M12 2v34M4 28l8 8 8-8"/></svg>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+<span style="border: 1px dashed #0E5E5B; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #093F3D">Consistent resolutions</span>
+<span style="border: 1px dashed #0E5E5B; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #093F3D">Fewer assisted resolutions</span>
+<span style="border: 1px dashed #0E5E5B; border-radius: 8px; padding: 10px 16px; font-size: 15px; color: #093F3D">More empathetic conversations</span>
+</div>
+</div>
+
+<div style="margin-top: 40px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">Rollout: a new view inside the legacy product</p>
+<h3 style="margin: 0; font-size: 26px; line-height: 1.25; font-weight: 400">Introduce the new experience without forcing a hard cutover</h3>
+<p>The new solution was delivered as a tabbed view that opens inside the legacy product. New agents are trained on the new view, while the legacy view stays available to expert agents who handle complex scenarios the new view doesn’t yet support.</p>
+<p>This let the organization start reducing training and onboarding burden right away without taking capability away from its most experienced agents. As the new view covers more scenarios, reliance on the legacy view shrinks, with the goal of eventually sunsetting the legacy product.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">Legacy product shell</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div style="background: #E4EFEC; border: 2px solid #0E5E5B; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">New tab</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; font-weight: 400">New view</p>
+<p style="font-size: 15px; color: #3C4846">Where new agents are trained. Covers the common, well-understood scenarios.</p>
+</div>
+<div style="background: #FBEFE4; border: 1px solid #E6CDB5; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #7A3F0B; font-weight: 600">Existing tab</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 22px; font-weight: 400">Legacy view</p>
+<p style="font-size: 15px; color: #3C4846">Stays available to expert agents for complex scenarios the new view doesn’t yet support.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #E3E0D8">
+<svg width="40" height="24" viewBox="0 0 40 24" fill="none" stroke="#0E5E5B" stroke-width="2" aria-hidden="true"><path d="M2 12h34M28 4l8 8-8 8"/></svg>
+<p style="font-weight: 600">Goal: sunset the legacy product as the new view takes on more scenarios.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 24px; background: #E4EFEC">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">The new view in action</p>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 400">Scenario: “Customer can’t make their normal payment.”</h3>
+<p>A walkthrough of the guided workflow from verification to resolution. Each step narrows the decision space, so only the questions and options that apply to this customer appear.</p>
+</div>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">1</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Agent verifies identity and delivers required disclosures</p>
+<p style="font-size: 16px; color: #3C4846">The agent confirms the caller’s identity claim, delivers the required call-recording disclosure, and selects who is on the line before any account data is surfaced.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/985fdf393adb.webp" alt="Identification and disclosure screen" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">2</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">System requires two-factor verification before any account data is shown</p>
+<p style="font-size: 16px; color: #3C4846">Two independent verification methods are required before proceeding, reducing the risk of releasing account information to the wrong party.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/c989d2733e5b.webp" alt="Two-factor verification screen" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">3</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Agent delivers the Mini Miranda disclosure before continuing</p>
+<p style="font-size: 16px; color: #3C4846">The required debt-collection disclosure is presented as a guided step, with agent acknowledgment captured before the call can continue.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/b50dbf99005b.webp" alt="Mini Miranda disclosure screen" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">4</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Underlying Circumstances opens directly on the delinquent account</p>
+<p style="font-size: 16px; color: #3C4846">The prompt surfaces automatically once an account shows delinquency, starting with whether the customer can bring it current.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/ee2a6ce89c82.webp" alt="Underlying Circumstances initial prompt" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">5</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Agent opens the specific account before answering</p>
+<p style="font-size: 16px; color: #3C4846">The same prompt follows the agent into the account-level view: full balance, delinquency, and offer history in place before a decision gets made.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/da724c27671c.webp" alt="Underlying Circumstances with account detail" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">6</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Agent confirms the customer can’t make the payment</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/fb73e90dc177.webp" alt="Underlying Circumstances with customer cannot pay selected" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">7</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Agent documents what changed in the customer’s situation</p>
+<p style="font-size: 16px; color: #3C4846">Selectable, reportable categories replace free-text notes: high debt level, reduced income, unexpected expenses, oversight, or unable to obtain.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/4cb7c46b74a2.webp" alt="Underlying Circumstances reason selection" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">8</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">System asks structured follow-up questions to size the hardship</p>
+<p style="font-size: 16px; color: #3C4846">Expected duration, total net income, and monthly housing payment: the detail eligibility needs, without the agent having to know what to ask.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/1a025b00274a.webp" alt="Underlying Circumstances hardship detail questions" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">9</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Eligibility rules run behind the scenes</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<div style="background: #FFFFFF; border: 1px dashed #0E5E5B; border-radius: 10px; padding: 24px 28px; display: flex; flex-direction: column; gap: 6px">
+<p style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">System auto-evaluates eligibility</p>
+<p style="font-size: 16px; color: #3C4846">Payment history · Account standing · Program rules · Delinquency stage · Prior hardship history</p>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
+<div style="flex: 1 1 280px; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: #0E5E5B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 16px">10</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 400">Only qualifying payment options appear, and the agent schedules the resolution</p>
+<p style="font-size: 16px; color: #3C4846">The programs shown reflect what this customer is actually eligible for; the agent selects one and schedules it without leaving the account.</p>
+</div>
+</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<img src="images/48bd1cdfbbcd.webp" alt="Payment programs showing only qualifying options" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 400">5. Defined experience principles</h3>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; max-width: 760px">Standardize the decision-making, not the human conversation.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<div style="background: #F5F4F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 15px; color: #0E5E5B; font-weight: 400">01</p>
+<p style="font-weight: 600; font-size: 18px">Guide by default</p>
+<p style="font-size: 15px; color: #3C4846">Surface relevant next actions within the context of the customer interaction.</p>
+</div>
+<div style="background: #F5F4F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 15px; color: #0E5E5B; font-weight: 400">02</p>
+<p style="font-weight: 600; font-size: 18px">Preserve autonomy</p>
+<p style="font-size: 15px; color: #3C4846">Let agents navigate independently when circumstances require it.</p>
+</div>
+<div style="background: #F5F4F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 15px; color: #0E5E5B; font-weight: 400">03</p>
+<p style="font-weight: 600; font-size: 18px">Embed institutional knowledge</p>
+<p style="font-size: 15px; color: #3C4846">Reduce dependence on memorized training and external workarounds.</p>
+</div>
+<div style="background: #F5F4F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 15px; color: #0E5E5B; font-weight: 400">04</p>
+<p style="font-weight: 600; font-size: 18px">Progressively reduce complexity</p>
+<p style="font-size: 15px; color: #3C4846">Narrow available options as customer information becomes known.</p>
+</div>
+<div style="background: #F5F4F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 15px; color: #0E5E5B; font-weight: 400">05</p>
+<p style="font-weight: 600; font-size: 18px">Enable empathy</p>
+<p style="font-size: 15px; color: #3C4846">Reduce decision burden so agents can give more attention to the customer.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div>
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">The strategic transformation</p>
+<h3 style="margin: 10px 0 0; font-size: 26px; font-weight: 400">From interface modernization to workflow transformation</h3>
+</div>
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px">
+<table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 16px">
+<thead>
+<tr style="text-align: left">
+<th style="padding: 18px 24px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600; border-bottom: 1px solid #E3E0D8">Dimension</th>
+<th style="padding: 18px 24px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #7A3F0B; font-weight: 600; border-bottom: 1px solid #E3E0D8">Original direction</th>
+<th style="padding: 18px 24px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #0E5E5B; font-weight: 600; border-bottom: 1px solid #E3E0D8">Proposed direction</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Design focus</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Interface modernization</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Workflow transformation</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Interaction model</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Free-form navigation</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Guided flexibility</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Information architecture</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Card-based organization</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Contextual, task-driven actions</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Decision-making</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Agent-dependent</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">System-supported</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Expertise</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Memorized training</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Embedded institutional knowledge</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Flexibility</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Unrestricted navigation</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Guided workflows with exception paths</td></tr>
+<tr><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 600">Empathy</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; color: #3C4846">Expected agent behavior</td><td style="padding: 16px 24px; border-bottom: 1px solid #EEECE6; font-weight: 500">Supported by reduced cognitive load</td></tr>
+<tr><td style="padding: 16px 24px; font-weight: 600">Business value</td><td style="padding: 16px 24px; color: #3C4846">Improved usability</td><td style="padding: 16px 24px; font-weight: 500">Operational scalability and consistency</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background: #0C1B3D; color: #F5F4F0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 260px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #F2B77E; font-weight: 600">04 · Result</p>
+<h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">A research-informed alternative to the original direction</h2>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; color: #D3DCEE">
+<p>My contribution helped reframe the Collections Workstation initiative from a visual modernization effort into an opportunity to improve how collections work is performed. Through customer discovery and systems thinking, I identified the limits of an interface-first strategy and proposed an interaction model that connected agent needs with operational objectives.</p>
+<p>Rather than designing a system that assumed every agent had expert-level knowledge, I proposed embedding that expertise directly into the experience.</p>
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A9C1F0; font-weight: 600; margin-top: 8px">The direction it established</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 32px; color: #F5F4F0">
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Reducing average call handling time</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Improving resolution consistency across comparable circumstances</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Fewer assisted resolutions, so senior agents step in less often</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Fewer escalations handed off to senior agents</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Accelerating novice-agent proficiency</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Reducing dependence on extensive training</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Improving agent confidence and independence</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">Creating conditions for more empathetic customer interactions</p>
+<p style="padding-top: 12px; border-top: 1px solid #2B3D66">A phased path to sunsetting the legacy product</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">Measurement framework</p>
+<h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 400">Evaluated on operational performance, not just usability</h3>
+<p style="color: #3C4846">The proposed experience is designed to be measured against the outcomes the business already tracks. The estimated figures come from one month of call reporting at a single call center, identifying which calls the guided workflow would affect, based on call type and whether the call required an assisted resolution. They are estimates, not measured results.</p>
+</div>
+<div style="flex: 999 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Average handle time</span><span style="font-size: 14px; font-weight: 600; color: #0E5E5B; white-space: nowrap">↓ Decrease</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Time to agent proficiency</span><span style="font-size: 14px; font-weight: 600; color: #0E5E5B; white-space: nowrap">↓ Decrease</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Training dependency</span><span style="font-size: 14px; font-weight: 600; color: #0E5E5B; white-space: nowrap">↓ Decrease</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Perceived cognitive workload</span><span style="font-size: 14px; font-weight: 600; color: #0E5E5B; white-space: nowrap">↓ Decrease</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Resolution consistency</span><span style="font-size: 14px; font-weight: 600; color: #7A3F0B; white-space: nowrap">↑ Increase</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Agent confidence</span><span style="font-size: 14px; font-weight: 600; color: #7A3F0B; white-space: nowrap">↑ Increase</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 500">Customer satisfaction</span><span style="font-size: 14px; font-weight: 600; color: #7A3F0B; white-space: nowrap">↑ Increase</span></div>
+</div>
+<div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div style="background: #0C1B3D; color: #FFFFFF; border-radius: 14px; padding: 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<p style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #F2B77E; font-weight: 600">Primary signal</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 24px; font-weight: 400">Assisted resolution rate</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 28px; font-weight: 400; color: #F2B77E">↓ 50%</p>
+</div>
+<p style="font-size: 16px; color: #D3DCEE">How often a senior agent has to step in to help an agent finish a call. This is the metric the guided workflow targets most directly: with eligibility rules and next steps in the flow, agents need far less live help to reach a resolution on their own.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 14px; padding: 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<p style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">Secondary signal</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px">
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 24px; font-weight: 400">Senior-agent escalation rate</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: 28px; font-weight: 400; color: #0E5E5B">↓ 25%</p>
+</div>
+<p style="font-size: 16px; color: #3C4846">How often a call is handed off to a senior agent entirely. Escalations are driven more by complaints and disputes than by agent experience, so this rate moves less than assisted resolutions.</p>
+</div>
+</div>
+<figure style="flex: 1 1 100%; margin: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">Supporting data: agent performance report</p>
+<p style="font-size: 14px; color: #5B6664">Representative report</p>
+</div>
+<div style="overflow-x: auto; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
+<img src="images/51052182badb.webp" alt="Agent performance report table listing each associate’s tenure in months, experience tier (Developing, Proficient or Advanced), calls, right-party contacts, accounts current, minimum attainment, cure rate, program solutions, escalations and escalation rate." style="width: 100%; min-width: 760px; height: auto; display: block">
+</div>
+<figcaption style="display: flex; flex-direction: column; gap: 6px; max-width: 860px">
+<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">Where the estimates came from</span>
+<span style="color: #3C4846; font-size: 16px">Monthly call reporting broke outcomes down by agent and experience tier: right-party contacts, minimum attainment, cure rate, program solutions and escalations. Comparing developing agents with proficient and advanced agents on the same kinds of calls showed current outcomes and let me estimate how far the guided workflow could reduce assisted resolutions, escalations and average handle time.</span>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div>
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">What this project demonstrates</p>
+<h3 style="margin: 10px 0 0; font-size: 26px; font-weight: 400">Leadership without a leadership title</h3>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 40px">
+<div><p style="font-weight: 600; font-size: 18px">Organizational influence</p><p style="margin-top: 6px; color: #3C4846">Created opportunities for customer discovery despite limited UX autonomy and an established product direction.</p></div>
+<div><p style="font-weight: 600; font-size: 18px">Strategic problem framing</p><p style="margin-top: 6px; color: #3C4846">Distinguished the symptoms of interface complexity from the underlying problem of decision complexity.</p></div>
+<div><p style="font-weight: 600; font-size: 18px">Systems thinking</p><p style="margin-top: 6px; color: #3C4846">Connected workforce retention, business rules, cognitive load, training, operational efficiency, and customer experience.</p></div>
+<div><p style="font-weight: 600; font-size: 18px">Experience strategy</p><p style="margin-top: 6px; color: #3C4846">Proposed a scalable interaction model balancing standardization with human judgment and flexibility.</p></div>
+<div><p style="font-weight: 600; font-size: 18px">Business acumen</p><p style="margin-top: 6px; color: #3C4846">Connected UX decisions to operational costs, workforce productivity, and resolution quality.</p></div>
+<div><p style="font-weight: 600; font-size: 18px">Leadership without authority</p><p style="margin-top: 6px; color: #3C4846">Influenced the direction of a product initiative while operating as an individual contributor.</p></div>
+</div>
+</div>
+</section>
+
+<footer style="padding: 96px 24px; background: #E4EFEC">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">Design philosophy</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; font-weight: 400; max-width: 960px">“In a high-turnover workforce, expert-level knowledge should be a capability of the system, not a prerequisite of the user.”</p>
+<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.3; font-weight: 400; color: #0E5E5B; max-width: 860px">“Standardize the decision-making process, not the human conversation.”</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
