@@ -166,6 +166,7 @@ section{scroll-margin-top:64px}
 .hiw{padding:88px 24px}
 .hiw .wrap{display:flex;flex-direction:column;gap:40px}
 .hiw-lead{font-size:17px;color:var(--ink2)}
+.hiw .split{align-items:flex-end}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
 .step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
 .step-num{font-family:var(--serif);font-size:15px;color:var(--teal)}
@@ -178,11 +179,24 @@ section{scroll-margin-top:64px}
 .ai-table tr:last-child td{border-bottom:none}
 .ai-table td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
 .ai-table td.tools{font-size:14px;font-weight:600;color:var(--teal);white-space:nowrap}
+.anchor-alias{position:relative;top:-64px;display:block;height:0}
+.principles-strip{padding-top:8px}
+.pr-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pr-item{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.pr-item:hover{border-color:var(--teal);color:var(--ink)}
+.pr-num{font-family:var(--serif);font-size:15px;color:var(--teal)}
+.pr-name{font-weight:600;font-size:16px;line-height:1.3}
+.pr-seen{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--teal)}
+.team-line{margin-top:20px;font-size:16px;color:var(--ink2);max-width:860px}
+.team-line a{font-weight:600;text-decoration:none;white-space:nowrap}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* ─── ABOUT ─── */
 .about{padding:88px 24px;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .about .split-right p{color:var(--ink2)}
+.about .split{align-items:flex-end}
+.about-portrait{display:block;width:160px;height:160px;border-radius:50%;object-fit:cover;border:1px solid var(--line2);box-shadow:0 0 0 6px var(--white),0 0 0 7px var(--line);margin:0 0 28px 7px}
+@media (max-width:640px){.about-portrait{width:120px;height:120px;margin-bottom:20px}}
 
 /* ─── CONTACT / FOOTER ─── */
 .contact{padding:96px 24px;background:var(--mint)}
@@ -203,6 +217,7 @@ footer .footer-email{margin-top:8px}
   .feature-visual{order:-1}
   .lip-grid{grid-template-columns:1fr}
   .lip-people{grid-template-columns:1fr}
+  .pr-grid{grid-template-columns:1fr 1fr}
   .proof-strip{grid-template-columns:1fr 1fr}
   .proof-item:nth-child(3){padding-left:0;border-left:none}
   .proof-item:nth-child(n+3){border-top:1px solid var(--line)}
@@ -219,6 +234,7 @@ footer .footer-email{margin-top:8px}
   .mw-btn{width:40px;height:40px}
   .feature-metrics{grid-template-columns:1fr}
   .proof-strip{grid-template-columns:1fr}
+  .pr-grid{grid-template-columns:1fr}
   .proof-item,.proof-item + .proof-item{padding:16px 0;border-left:none}
   .proof-item + .proof-item{border-top:1px solid var(--line)}
 }
@@ -230,7 +246,6 @@ footer .footer-email{margin-top:8px}
 <a class="brand" href="#top"><img alt="William Teppig" src="images/f77d54b9a753.webp"></a>
 <div class="nav-links">
 <a href="#work">Work</a>
-<a href="#leadership">Approach</a>
 <a href="#process">How I Work</a>
 <a href="#about">About</a>
 </div>
@@ -273,7 +288,7 @@ footer .footer-email{margin-top:8px}
 <p class="feature-strength">Own outcomes beyond handoff</p>
 <p class="feature-eyebrow">Premier · Enterprise Healthcare Supply Chain</p>
 <h3>From database report to supply chain decision tool</h3>
-<p class="feature-attr">Premier, Inc. · Principal UX Designer · Owned the Buyer experience</p>
+<p class="feature-attr">Principal UX Designer · Owned the Buyer experience</p>
 <p class="feature-desc">Rebuilt a legacy ERP approval flow around the five questions an approver actually asks, from heuristic evaluation and journey mapping through redesigned screens on the PINC AI Design System.</p>
 <div class="feature-tags"><span>Systems Thinking</span><span>Design System</span><span>Heuristic Evaluation</span></div>
 <div class="feature-metrics">
@@ -290,7 +305,7 @@ footer .footer-email{margin-top:8px}
 <p class="feature-strength">Align teams around shared outcomes</p>
 <p class="feature-eyebrow">Bank of America · Financial Services</p>
 <h3>Simplifying the work, not just the interface</h3>
-<p class="feature-attr">Bank of America · Co-product designer · Individual contributor</p>
+<p class="feature-attr">Co-product designer · Individual contributor</p>
 <p class="feature-desc">Joined after the product direction was set, observed 20 real collections calls with a product partner, and reframed a screen refresh into a guided workflow that builds business rules and eligibility into the system.</p>
 <div class="feature-tags"><span>Problem Reframing</span><span>Customer Discovery</span><span>Workflow Orchestration</span></div>
 <div class="feature-metrics">
@@ -307,7 +322,7 @@ footer .footer-email{margin-top:8px}
 <p class="feature-strength">Let evidence guide decisions</p>
 <p class="feature-eyebrow">Premier + Pharmacy Quality Solutions · Pharmacy Quality</p>
 <h3>Beyond the Score: Finding the Right Patient Intervention</h3>
-<p class="feature-attr">Premier, Inc. · Principal UX Designer</p>
+<p class="feature-attr">Principal UX Designer</p>
 <p class="feature-desc">Designed and tested EQuIPP 2.0, taking pharmacists from a failing quality measure to the patients behind it. Six moderated sessions validated the flow and showed the real risk was comprehension, not navigation.</p>
 <div class="feature-tags"><span>Usability Research</span><span>Prototyping</span><span>Healthcare</span></div>
 <div class="feature-metrics">
@@ -324,7 +339,7 @@ footer .footer-email{margin-top:8px}
 <p class="feature-strength">Create clarity from ambiguity</p>
 <p class="feature-eyebrow">Premier · Crisis Response</p>
 <h3>Designing a crisis forecasting MVP under uncertainty</h3>
-<p class="feature-attr">Premier, Inc. · Principal UX Designer</p>
+<p class="feature-attr">Principal UX Designer</p>
 <p class="feature-desc">Led UX for an early-COVID outbreak forecasting tool with no precedent, a data model still being built, and three audiences nobody had prioritized yet, partnering daily with data science to ship.</p>
 <div class="feature-tags"><span>0-to-1 Design</span><span>Data Visualization</span><span>Cross-Functional Leadership</span></div>
 <div class="feature-metrics">
@@ -392,68 +407,17 @@ footer .footer-email{margin-top:8px}
 </div>
 </section>
 
-<!-- ─── LEADERSHIP IN PRACTICE ─── -->
-<section class="lip" id="leadership">
-<div class="wrap">
-<div>
-<p class="eyebrow amber">03 · Approach</p>
-<h2 class="sec-title">How I lead without managing.</h2>
-</div>
-<div class="belief">
-<p class="eyebrow teal">What I believe</p>
-<p class="quote">I believe in servant leadership. We win as a team and take our lumps as a team, and my job is to make the people around me better.</p>
-</div>
-<div class="lip-grid">
-<div class="lip-card">
-<p class="lip-tag">Principle 01</p>
-<h3>Create clarity from ambiguity</h3>
-<p>Shipped an outbreak-forecasting MVP in weeks with no brief, no precedent and a data model still being built.</p>
-<a href="Crisis%20Forecasting%20Planning.html">Seen in: Crisis Forecasting →</a>
-</div>
-<div class="lip-card">
-<p class="lip-tag">Principle 02</p>
-<h3>Align teams around shared outcomes</h3>
-<p>Joined after the direction was set, reframed a screen refresh into a guided workflow, and brought Product, Engineering, Compliance and Operations onto one decision framework.</p>
-<a href="collections_agent_workstation.html">Seen in: Bank of America Collections →</a>
-</div>
-<div class="lip-card">
-<p class="lip-tag">Principle 03</p>
-<h3>Let evidence guide decisions</h3>
-<p>Six moderated sessions showed the real risk was comprehension, not navigation, and became eight prioritized recommendations.</p>
-<a href="equipp_pharmacy_quality.html">Seen in: EQuIPP 2.0 →</a>
-</div>
-<div class="lip-card">
-<p class="lip-tag">Principle 04</p>
-<h3>Own outcomes beyond handoff</h3>
-<p>Rebuilt the approval flow for 40% fewer steps, then defined the usability study and success targets to measure it.</p>
-<a href="supply_chain_hero_variant.html">Seen in: Supply Chain →</a>
-</div>
-<div class="lip-card lead lip-people">
-<div>
-<p class="lip-tag">Mentoring &amp; design critique · Premier</p>
-<h3>Developing designers, strengthening teams</h3>
-</div>
-<div>
-<p>Mentored UX designers and UX researchers through coaching, design critique and shared standards, giving them real ownership and the confidence to take on increasingly complex work.</p>
-<a href="leadership.html#people-leadership">How I mentor →</a>
-</div>
-</div>
-</div>
-<div><a class="btn btn-teal" href="leadership.html">See my full approach →</a></div>
-</div>
-</section>
-
-<!-- ─── HOW I WORK + AI ─── -->
+<!-- ─── HOW I WORK (process, AI, principles) ─── -->
 <section class="hiw" id="process">
+<span id="leadership" class="anchor-alias" aria-hidden="true"></span>
 <div class="wrap">
 <div class="split">
 <div class="split-left">
-<p class="eyebrow amber">04 · How I work</p>
+<p class="eyebrow amber">03 · How I work</p>
 <h2 class="sec-title">AI speeds up the work. Research and judgment still lead it.</h2>
 </div>
 <div class="split-right">
-<p class="hiw-lead">AI is built into each step of my process to speed up synthesis, exploration and prototyping, a practice I developed through LPL's Copilot and Cursor training and my own work with Claude, ChatGPT and Figma Make.</p>
-<p><a href="leadership.html#process" style="font-weight:600;text-decoration:none">Read about my process →</a></p>
+<p class="hiw-lead">I do the work hands-on, in close collaboration with product, engineering and business partners, using seven connected activities scaled to how much is unknown. AI is built into each step to speed up synthesis, exploration and prototyping, a practice I developed through LPL's Copilot and Cursor training and my own work with Claude, ChatGPT and Figma Make.</p>
 </div>
 </div>
 
@@ -484,6 +448,16 @@ footer .footer-email{margin-top:8px}
 </table>
 </div>
 </div>
+<div class="principles-strip">
+<p class="eyebrow" style="margin-bottom:16px">Four principles I bring to every project</p>
+<div class="pr-grid">
+<a class="pr-item" href="Crisis%20Forecasting%20Planning.html"><span class="pr-num">01</span><span class="pr-name">Create clarity from ambiguity</span><span class="pr-seen">Seen in: Crisis Forecasting →</span></a>
+<a class="pr-item" href="collections_agent_workstation.html"><span class="pr-num">02</span><span class="pr-name">Align teams around shared outcomes</span><span class="pr-seen">Seen in: Bank of America →</span></a>
+<a class="pr-item" href="equipp_pharmacy_quality.html"><span class="pr-num">03</span><span class="pr-name">Let evidence guide decisions</span><span class="pr-seen">Seen in: EQuIPP 2.0 →</span></a>
+<a class="pr-item" href="supply_chain_hero_variant.html"><span class="pr-num">04</span><span class="pr-name">Own outcomes beyond handoff</span><span class="pr-seen">Seen in: Supply Chain →</span></a>
+</div>
+<p class="team-line">We win as a team and take our lumps as a team. Along the way I mentor designers and researchers through coaching and design critique.</p>
+</div>
 </div>
 </section>
 
@@ -491,12 +465,13 @@ footer .footer-email{margin-top:8px}
 <section class="about" id="about">
 <div class="wrap split">
 <div class="split-left">
-<p class="eyebrow amber">05 · About</p>
-<h2 class="sec-title">A hands-on product designer</h2>
+<img class="about-portrait" src="images/portrait-william-teppig.webp" alt="Portrait of William Teppig" width="160" height="160" loading="lazy">
+<p class="eyebrow amber">04 · About</p>
+<h2 class="sec-title">From buildings to software</h2>
 </div>
 <div class="split-right">
-<p>Over 15+ years at Wells Fargo, Premier, Bank of America and LPL Financial, I've designed for the people who keep complex enterprise work moving: procurement teams, pharmacists, quality analysts and collections agents. I stay close to the design details while helping shape product direction.</p>
-<p>My work starts with systems thinking: mapping how fragmented tools and data actually flow through a business before redesigning the experience around the roles that use them. I've led UX strategy from research and information architecture through the design systems that keep multi-product platforms cohesive as they scale.</p>
+<p>My path into UX ran through architecture and web marketing. Architecture taught me to design for how people actually use a space. Marketing taught me to measure whether it worked. Designing applications brought the two together, and it's still how I approach every project.</p>
+<p>I'm most at home with the problems other people find tedious: approval queues, eligibility rules, reports nobody quite trusts. I like untangling them alongside the people who live with them every day and the engineers who have to build the fix.</p>
 </div>
 </div>
 </section>
