@@ -1,13 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Designing a crisis forecasting MVP under uncertainty · William Teppig</title>
-<meta name="description" content="Crisis Forecasting and Planning case study: designing an outbreak early-warning MVP before the users, data model and requirements had settled."/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
-<style>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forecasting COVID-19 under uncertainty | William Teppig</title><style>
 body{margin:0;background:#F5F4F0}
 a{color:#0E5E5B}a:hover{color:#093F3D}
 h1,h2,h3,h4{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
@@ -16,39 +8,12 @@ ul{margin:0;padding-left:20px}
 li{margin:0 0 8px}
 .site-nav .nav-links a:hover{color:#006d77 !important}
 @media (max-width:640px){.site-nav{flex-wrap:wrap;height:auto !important;padding:12px 24px !important;gap:10px}.site-nav .nav-links{flex-wrap:wrap;gap:12px 18px !important}}
-</style>
-</head>
-<body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #16201F; background: #F5F4F0; font-size: 17px; line-height: 1.6">
-
-<nav class="site-nav" aria-label="Main" style="position: sticky; top: 0; z-index: 100; background: rgba(248, 248, 246, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid #E4E4E0; padding: 0 48px; display: flex; align-items: center; justify-content: space-between; height: 64px; box-sizing: border-box">
-<a href="index.html#top" style="display: inline-flex; align-items: center; text-decoration: none"><img alt="William Teppig" src="images/f77d54b9a753.webp" style="height: 28px; width: auto; display: block"></a>
-<div class="nav-links" style="display: flex; gap: 32px; align-items: center">
-<a href="index.html#work" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">Work</a>
-<a href="index.html#process" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">How I Work</a>
-<a href="index.html#about" style="font-size: 12px; font-weight: 500; color: #4A4A46; text-decoration: none; letter-spacing: 0.02em">About</a>
-</div>
-</nav>
-
-<header style="background: #FFFFFF; color: #16201F; padding: 96px 24px 0">
-<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<p style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #16201F; font-weight: 600">Premier · Crisis Response</p>
-<h1 style="margin: 0; font-size: clamp(44px, 6vw, 84px); line-height: 1.02; font-weight: 400; max-width: 960px">Designing a crisis forecasting MVP under uncertainty.</h1>
-<p style="font-size: 21px; line-height: 1.55; color: #16201F; max-width: 780px">During the early COVID-19 crisis, the team needed an early-warning product before the audience, data model, and requirements had stabilized. I led UX decisions for a focused MVP, balancing speed, evolving evidence, and the needs of three different user groups.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px">
-<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Crisis response</span>
-<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Designing under uncertainty</span>
-<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Data visualization</span>
-<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Multi-audience UX</span>
-<span style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9C6BE; border-radius: 999px; color: #16201F">Rapid MVP delivery</span>
-</div>
-</div>
-<div style="max-width: 1120px; margin: 64px auto 0">
-<img src="images/a321607bde94.webp" alt="Crisis Forecasting and Planning: county drill-down showing active and predicted cases with a confidence band, and facility-level bed capacity" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-bottom: 0; border-radius: 12px 12px 0 0; background: #FFFFFF">
-</div>
-</header>
-
-<section aria-label="Impact and results" style="background: #0C1B3D; color: #FFFFFF; padding: 36px 24px">
+</style><link rel="stylesheet" href="portfolio.css"></head>
+<body class="alt"><a class="skip" href="#main">Skip to content</a><header class="alt-header"><div class="shell"><a class="wordmark" href="index.html">William Teppig</a><nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#process">How I work</a><a href="index.html#about">About</a></nav></div></header><main id="main">
+<section class="shell case-intro"><a class="back" href="index.html#work">← Selected work</a><p class="eyebrow">Premier</p><h1>Forecasting COVID-19 under uncertainty</h1><p class="lead">I worked with data science to turn a developing forecast into an MVP for three audiences.</p></section>
+<figure class="shell feature-figure feature-figure--crop"><img src="https://portfolio-teppig.vercel.app/images/cb6a90def902.webp" alt="National map showing predicted COVID-19 cases by county" loading="lazy"></figure>
+<section class="shell glance" aria-labelledby="glance-title"><h2 id="glance-title">At a glance</h2><dl><div><dt>The problem</dt><dd>Early in COVID-19, Premier needed an outbreak early-warning product before its users, data model or requirements had been settled.</dd></div><div><dt>My role</dt><dd>Principal UX Designer. Partnered with Premier Supply Chain Management, data science and engineering, with weekly and sometimes daily reviews as the model changed.</dd></div><div><dt>Key decision</dt><dd>Design one forecast for three audiences at different levels of detail, skip lo-fi, and treat every high-fidelity build as a hypothesis reviewed with data science.</dd></div><div><dt>Outcome</dt><dd>An MVP shipped in weeks on Premier's existing BI reporting platform, and the way of working was reused on later crisis-response efforts.</dd></div></dl></section>
+<section class="shell research-details" aria-label="Research and design details"><div class="archive"><section aria-label="Impact and results" style="background: #0C1B3D; color: #FFFFFF; padding: 36px 24px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px">
 <p style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #BFD0F2; font-weight: 600">Impact &amp; results</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 0">
@@ -68,31 +33,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
-<section style="padding: 72px 24px 0">
-<div style="box-sizing: border-box; max-width: 1120px; margin: 0 auto; background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px; padding: 36px 40px; display: flex; flex-direction: column; gap: 24px">
-<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">At a glance</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 36px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">The problem</p>
-<p style="font-size: 16px">Early in COVID-19, Premier needed an outbreak early-warning product before its users, data model or requirements had been settled.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">My role</p>
-<p style="font-size: 16px">Principal UX Designer. Partnered with Premier Supply Chain Management, data science and engineering, with weekly and sometimes daily reviews as the model changed.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">Key decision</p>
-<p style="font-size: 16px">Design one forecast for three audiences at different levels of detail, skip lo-fi, and treat every high-fidelity build as a hypothesis reviewed with data science.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #5B6664; font-weight: 600">Outcome</p>
-<p style="font-size: 16px">An MVP shipped in weeks on Premier's existing BI reporting platform, and the way of working was reused on later crisis-response efforts.</p>
-</div>
-</div>
-</div>
-</section>
-
 <section style="padding: 56px 24px 24px">
 <div style="max-width: 1120px; margin: 0 auto">
 <div style="background: #E4EFEC; border-radius: 16px; padding: 44px 48px">
@@ -101,8 +41,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
-<!-- 01 · SITUATION -->
 <section style="padding: 72px 24px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 260px">
@@ -110,13 +48,12 @@ li{margin:0 0 8px}
 <h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">A crisis product with no brief to design from</h2>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p>Premier's Crisis Forecasting and Planning tool used the company's national database to track COVID-19 symptoms nationally and predict where outbreaks would emerge next, so resources could reach frontline healthcare workers before a crisis peaked.</p>
-<p>Almost nothing about the problem was settled when design work started: not the users, not the data, not the format an "outbreak forecast" should even take.</p>
+<p>Premier used its national database to track COVID-19 symptoms and forecast outbreaks so resources could reach frontline teams before cases peaked.</p>
+<p>At the start, the audience, available data and forecast format were still taking shape.</p>
 <p>The team couldn't wait for those answers. Every week without a forecast was a week hospitals and health authorities spent reacting to outbreaks instead of preparing for them.</p>
 </div>
 </div>
 </section>
-
 <section style="padding: 0 24px 80px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 16px; padding: 40px 44px">
@@ -140,8 +77,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
-<!-- 02 · TASK -->
 <section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 260px">
@@ -149,7 +84,7 @@ li{margin:0 0 8px}
 <h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">Lead UX decisions before the questions had answers</h2>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p>As Principal UX Designer, I was responsible for turning an unformed idea into a usable early-warning product, fast enough to matter during the crisis. That meant:</p>
+<p>As Principal UX Designer, I had to turn an early idea into a usable warning tool quickly. That meant:</p>
 <ul>
 <li>Deciding who the forecast served before stakeholders had formally scoped any audience.</li>
 <li>Representing predictions, and the model's confidence in them, while both were still changing.</li>
@@ -161,8 +96,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
-<!-- 03 · ACTION -->
 <section style="padding: 72px 24px 32px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div>
@@ -172,7 +105,7 @@ li{margin:0 0 8px}
 
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
 <h3 style="margin: 0; font-size: 22px; font-weight: 400">1. Designed one forecast for three audiences, at different altitudes</h3>
-<p>Rather than wait for stakeholders to settle on a single primary user, I worked from the assumption that all three groups would need the same underlying forecast, just at different levels of detail. That assumption became the organizing principle for the interface, and it held up as the project matured.</p>
+<p>I started with a hypothesis: all three audiences needed the same forecast at different levels of detail. That became the organizing principle and held up as the project matured.</p>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
@@ -197,7 +130,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
 <section style="padding: 72px 24px; background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8; margin-top: 40px">
 <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -212,7 +144,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
 <section style="padding: 72px 24px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
 <p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6664; font-weight: 600">The working loop</p>
@@ -245,7 +176,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
 <section style="padding: 0 24px 80px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
@@ -257,26 +187,19 @@ li{margin:0 0 8px}
 <p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">First hi-fi pass</p>
 <p style="font-size: 14px; color: #5B6664">No lo-fi wireframes</p>
 </div>
-<img src="images/cb6a90def902.webp" alt="Crisis Forecasting and Planning: national county-level heatmap of predicted Covid-19 cases" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
-<figcaption style="display: flex; flex-direction: column; gap: 6px; max-width: 820px">
-<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">National heatmap</span>
-<span style="color: #3C4846; font-size: 16px">Every county scored and ranked by predicted case growth and social activity grade, so a response could target the specific counties trending worst, not an entire state.</span>
-</figcaption>
+<img src="https://portfolio-teppig.vercel.app/images/cb6a90def902.webp" alt="Crisis Forecasting and Planning: national county-level heatmap of predicted Covid-19 cases" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
+
 </figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
 <p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">First hi-fi pass</p>
 <p style="font-size: 14px; color: #5B6664">No lo-fi wireframes</p>
 </div>
-<img src="images/a321607bde94.webp" alt="Crisis Forecasting and Planning: county drill-down showing active and predicted cases with a confidence band, and facility-level bed capacity" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
-<figcaption style="display: flex; flex-direction: column; gap: 6px; max-width: 820px">
-<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; font-weight: 400">County drill-down</span>
-<span style="color: #3C4846; font-size: 16px">Active vs. predicted cases with a confidence band, plus facility-level staffed beds and market share, built so a hospital administrator could see lead time, not just a headline number.</span>
-</figcaption>
+<img src="https://portfolio-teppig.vercel.app/images/a321607bde94.webp" alt="Crisis Forecasting and Planning: county drill-down showing active and predicted cases with a confidence band, and facility-level bed capacity" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 12px; background: #FFFFFF">
+
 </figure>
 </div>
 </section>
-
 <section style="padding: 80px 24px; background: #E4EFEC">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
@@ -295,7 +218,7 @@ li{margin:0 0 8px}
 </div>
 </div>
 <div style="flex: 999 1 520px; min-width: 0">
-<img src="images/cb51a86d63b1.webp" alt="MVP dashboard, national map view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+<img src="https://portfolio-teppig.vercel.app/images/cb51a86d63b1.webp" alt="MVP dashboard, national map view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
@@ -307,7 +230,7 @@ li{margin:0 0 8px}
 </div>
 </div>
 <div style="flex: 999 1 520px; min-width: 0">
-<img src="images/757f7520447f.webp" alt="MVP dashboard, all-counties chart view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+<img src="https://portfolio-teppig.vercel.app/images/757f7520447f.webp" alt="MVP dashboard, all-counties chart view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-start; padding: 32px 0; border-top: 1px solid #B9D6D1">
@@ -319,13 +242,12 @@ li{margin:0 0 8px}
 </div>
 </div>
 <div style="flex: 999 1 520px; min-width: 0">
-<img src="images/9ded3d8c178c.webp" alt="MVP dashboard, county drill-down view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
+<img src="https://portfolio-teppig.vercel.app/images/9ded3d8c178c.webp" alt="MVP dashboard, county drill-down view, built on a BI reporting platform" style="width: 100%; height: auto; display: block; border: 1px solid #D9D6CE; border-radius: 10px; background: #FFFFFF">
 </div>
 </div>
 </div>
 </div>
 </section>
-
 <section style="padding: 72px 24px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
 <div>
@@ -351,8 +273,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
-<!-- 04 · RESULT -->
 <section style="padding: 72px 24px; background: #0C1B3D; color: #F5F4F0">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 260px">
@@ -360,7 +280,7 @@ li{margin:0 0 8px}
 <h2 style="margin: 10px 0 0; font-size: 36px; line-height: 1.15; font-weight: 400">The ambiguity didn't resolve before launch; the tool shipped anyway</h2>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; color: #D3DCEE">
-<p>A working, data-connected MVP reached users in weeks, serving all three audiences from one forecast.</p>
+<p>A data-connected MVP reached all three audiences in weeks using one forecast.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px 32px; margin-top: 8px">
 <div style="padding-top: 14px; border-top: 1px solid #2B3D66; display: flex; flex-direction: column; gap: 6px">
 <p style="font-weight: 600; font-size: 17px; color: #FFFFFF">Targeted response over blunt shutdowns</p>
@@ -382,7 +302,6 @@ li{margin:0 0 8px}
 </div>
 </div>
 </section>
-
 <section style="padding: 72px 24px; background: #FFFFFF; border-bottom: 1px solid #E3E0D8">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <div>
@@ -394,21 +313,9 @@ li{margin:0 0 8px}
 <div><p style="font-weight: 600; font-size: 18px">Test with all three audiences</p><p style="margin-top: 6px; color: #3C4846">Run the usability testing with health authorities, administrators and clinicians that the timeline didn't allow.</p></div>
 </div>
 </div>
-</section>
-
-<footer style="padding: 96px 24px; background: #E4EFEC">
-<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-<p style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #0E5E5B; font-weight: 600">Reflection</p>
-<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; font-weight: 400; max-width: 960px">“The absence of a brief is a design constraint, not a reason to wait.”</p>
-<p style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.3; font-weight: 400; color: #0E5E5B; max-width: 860px">Treat each build as something to be argued with, and let data science reviews stand in for the testing there isn't time to run.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding-top: 28px; border-top: 1px solid #B9D6D1">
-<a href="index.html#work" style="font-size: 14px; font-weight: 600; text-decoration: none; color: #3C4846">← All work</a>
-<a href="collections_agent_workstation.html" style="font-size: 14px; font-weight: 600; text-decoration: none; background: #0C1B3D; color: #FFFFFF; border-radius: 999px; padding: 13px 24px">Next case study: <span style="color: #F2B77E">Simplifying the work, not just the interface →</span></a>
-</div>
-<p style="font-size: 13px; color: #5B6664"><a href="mailto:wteppig@gmail.com" style="color: inherit">wteppig@gmail.com</a></p>
-</div>
-</footer>
+</section></div></section>
+<div class="shell case-next"><a href="index.html#work">← All work</a><a href="hospital_quality_performance.html">Next case study <span aria-hidden="true">→</span><strong>Finding underperforming hospital measures</strong></a></div>
+</main><footer class="alt-footer"><div class="shell"><strong>William Teppig</strong><a href="https://www.linkedin.com/in/billteppig/">LinkedIn ↗</a></div></footer>
 
 </div>
-</body>
-</html>
+</body></html>
