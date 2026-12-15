@@ -443,6 +443,20 @@ li{margin:0 0 8px}
 <p style="font-size: 16px; color: #3C4846">How often a call is handed off to a senior agent entirely. Escalations are driven more by complaints and disputes than by agent experience, so this rate moves less than assisted resolutions.</p>
 </div>
 </div>
+<details style="flex:1 1 100%; min-width:0; padding:16px 18px; background:white; border:1px solid var(--line); border-radius:10px">
+<summary style="cursor:pointer; color:var(--green); font-weight:700">View sample agent performance report</summary>
+<p style="margin:12px 0; color:var(--muted)">Representative report showing baseline measures, including escalation counts and rates. The impact figures are estimates based on the call reporting.</p>
+<button type="button" aria-label="Enlarge agent performance report" aria-haspopup="dialog" aria-controls="agent-report-dialog" onclick="document.getElementById('agent-report-dialog').showModal()" style="display:block; width:100%; padding:0; border:0; background:none; cursor:zoom-in"><img src="images/agent-performance-report.webp" alt="Agent performance report with call volumes, program solutions, and escalation counts and rates" width="1759" height="882" loading="lazy" style="display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:6px"></button>
+</details>
+<dialog id="agent-report-dialog" aria-labelledby="agent-report-title" style="width:min(96vw,1800px); max-width:96vw; max-height:92vh; padding:16px; border:1px solid var(--line); border-radius:10px; background:white; color:var(--ink)">
+<div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px">
+<h2 id="agent-report-title" style="margin:0; font-size:1.2rem">Agent performance report</h2>
+<form method="dialog"><button autofocus style="cursor:pointer; padding:6px 12px">Close</button></form>
+</div>
+<div tabindex="0" role="region" aria-label="Scrollable full-size report" style="overflow:auto; max-height:75vh">
+<img src="images/agent-performance-report.webp" alt="Agent performance report with call volumes, program solutions, and escalation counts and rates" width="1759" height="882" style="display:block; max-width:none">
+</div>
+</dialog>
 </div>
 </section>
 </div></section>
